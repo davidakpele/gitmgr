@@ -26,7 +26,7 @@ If you want to examine repositories outside the current directory, you can speci
 To install **gitmgr**, simply clone the repository and follow the instructions below:
 
 ```bash
-git clone git@github.com:trinhminhtriet/gitmgr.git
+git clone git@github.com:davidakpele/gitmgr.git
 cd gitmgr
 
 cargo build --release
